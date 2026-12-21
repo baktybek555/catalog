@@ -1,0 +1,26 @@
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.button,
+.active {
+  padding: 8px 16px;
+  border: 1px solid #333;
+  border-radius: 20px;
+  background: white;
+  cursor: pointer;
+}
+
+.active {
+  background: #333;
+  color: white;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+}
